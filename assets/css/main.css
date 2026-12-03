@@ -373,6 +373,27 @@ a.chip:hover { border-color: var(--ink); color: var(--ink); transform: translate
   padding-bottom: clamp(40px, 6vw, 72px);
 }
 .page-head .lead { max-width: 62ch; margin-top: 22px; }
+.page-head__intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(28px, 5vw, 72px);
+}
+.page-head__text { flex: 1 1 auto; min-width: 0; }
+.page-head__portrait {
+  flex: 0 0 auto;
+  width: clamp(150px, 18vw, 224px);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--bg-2);
+  box-shadow: 0 0 0 1px var(--line-soft), 0 18px 44px rgba(0, 0, 0, 0.08);
+}
+@media (max-width: 700px) {
+  .page-head__intro { flex-direction: column-reverse; align-items: flex-start; gap: 28px; }
+  .page-head__portrait { width: 112px; }
+}
 .crumbs { display: flex; gap: 8px; align-items: center; margin-bottom: 20px; }
 .crumbs a { color: var(--ink-3); }
 .crumbs a:hover { color: var(--ink); }
