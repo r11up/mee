@@ -106,6 +106,7 @@ section { position: relative; }
 }
 .h1 {
   font-size: clamp(2.2rem, 5.6vw, 3.9rem);
+  font-weight: 600;
   letter-spacing: -0.036em;
   line-height: 1.05;
 }

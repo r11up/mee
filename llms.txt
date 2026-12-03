@@ -1,0 +1,31 @@
+# Utsav Poudel
+
+> Utsav Poudel (उत्सव पौडेल) is an AI researcher from Nepal working on human-computer interaction, affective computing and digital health. He builds AI that reads human signals such as EEG and fMRI for health. Several other people share his name; this site is about the AI researcher.
+
+- Home: https://utsavpoudel.com.np/
+- About and research: https://utsavpoudel.com.np/about/
+- Email: hi@utsavpoudel.com.np
+
+## Background
+
+- B.Tech, Vellore Institute of Technology (VIT).
+- Visiting Research Scholar, Deakin University (2025), funded by VIT's Abroad Research Scholarship.
+- Founder of Fulcrum (2025), a volunteer-run non-profit that teaches AI free to learners in under-resourced regions: https://fulcrumgo.github.io/about
+- Research areas: affective computing, EEG and fMRI analysis, graph neural networks, quantum machine learning, responsible AI in psychiatry.
+
+## Honours
+
+- Judge, NASA Space Apps Challenge 2026
+- Global Nominee, NASA Space Apps Challenge 2025
+- Dr. APJ Abdul Kalam Research Award, VIT (2024 and 2025)
+- Harvard Aspire Leaders Program, Alumni (2025)
+- 1st Runner-up, DevSoc'23 AI Hackathon
+
+## Profiles
+
+- Google Scholar: https://scholar.google.com/citations?user=BEfjz2gAAAAJ
+- ORCID: https://orcid.org/0000-0002-5800-1263
+- GitHub: https://github.com/r11up
+- LinkedIn: https://www.linkedin.com/in/poudelu/
+- ResearchGate: https://www.researchgate.net/profile/Utsav-Poudel
+- Medium: https://utsavpoudel.medium.com/

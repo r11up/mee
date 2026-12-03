@@ -1,5 +1,5 @@
 {
-  "name": "Utsav Poudel — AI Researcher",
+  "name": "Utsav Poudel, AI Researcher",
   "short_name": "Utsav Poudel",
   "description": "AI researcher in human-computer interaction, affective computing and digital health.",
   "start_url": "/",
@@ -8,6 +8,7 @@
   "background_color": "#ffffff",
   "theme_color": "#ffffff",
   "icons": [
+    { "src": "/assets/m/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
     { "src": "/assets/m/7.png", "sizes": "500x500", "type": "image/png", "purpose": "any" }
   ]
 }

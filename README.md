@@ -41,6 +41,17 @@ Then open <http://localhost:8080>.
 - The four numbers on `/about/` (citations, papers, patents, Fulcrum students) are
   the only figures that go stale; the live list is linked out to Google Scholar.
 - Update `sitemap.xml` `lastmod` when a page changes substantially.
+- The `sameAs` list starts with ORCID (0000-0002-5800-1263), the strongest ID for a
+  researcher. `alternateName` carries the spelling variants and the Devanagari name.
+- `/about/` keeps the name in the `<h1>`; the big tagline above it is a `<p class="h1">`.
+- Photo filenames start with `utsav-poudel-` and every alt text names him; the sitemap
+  lists them as `<image:image>` so Google Images ties them to the name.
+- Icons: `/favicon.ico` (32+48), `icon-96`, `icon-180` (Apple), `icon-192`. Don't point
+  the 31px nav mark back at `7.png`, which is 125 KB.
+- `/llms.txt` is a plain-text profile for AI search tools (ChatGPT, Perplexity, Claude).
+  Keep it in step with the pages.
+- IndexNow: the key file is `/3a41930c638f5c040dad900697de1219.txt`. After a push, ping Bing and Yandex with
+  `curl -s -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json' -d '{"host":"utsavpoudel.com.np","key":"3a41930c638f5c040dad900697de1219","urlList":["https://utsavpoudel.com.np/","https://utsavpoudel.com.np/about/"]}'`
 
 ## Cloudflare caching — important when deploying
 
