@@ -41,6 +41,8 @@ Then open <http://localhost:8080>.
 - The four numbers on `/about/` (citations, papers, patents, Fulcrum students) are
   the only figures that go stale; the live list is linked out to Google Scholar.
 - Update `sitemap.xml` `lastmod` when a page changes substantially.
+- `index.html` carries a `google-site-verification` meta tag for the pouxuts@gmail.com
+  Search Console property (URL prefix). Removing it unverifies that account.
 - The `sameAs` list starts with ORCID (0000-0002-5800-1263), the strongest ID for a
   researcher. `alternateName` carries the spelling variants and the Devanagari name.
 - `/about/` keeps the name in the `<h1>`; the big tagline above it is a `<p class="h1">`.
