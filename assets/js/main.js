@@ -110,6 +110,49 @@
     });
   });
 
+  /* ---------- photo lightbox ----------
+     Thumbnails are plain links to the full image, so without JS
+     (or without <dialog>) a click still opens the picture. */
+  var thumbs = document.querySelectorAll('a[data-lightbox]');
+  if (thumbs.length && typeof HTMLDialogElement === 'function') {
+    var box = document.createElement('dialog');
+    box.className = 'lightbox';
+    box.setAttribute('aria-label', 'Photo');
+    box.innerHTML = '<img class="lightbox__img" alt=""><button class="lightbox__close" type="button" aria-label="Close photo">\u00d7</button>';
+    document.body.appendChild(box);
+    var big = box.querySelector('.lightbox__img');
+    var lastThumb = null;
+
+    var hide = function () {
+      if (!box.open) return;
+      box.classList.remove('is-shown');
+      var done = function () { if (!box.classList.contains('is-shown')) box.close(); };
+      if (reduced) done(); else setTimeout(done, 320);
+    };
+
+    thumbs.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        var small = a.querySelector('img');
+        big.src = a.getAttribute('href');
+        big.alt = small ? small.alt : '';
+        lastThumb = a;
+        box.showModal();
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { box.classList.add('is-shown'); });
+        });
+      });
+    });
+
+    box.addEventListener('click', hide);
+    box.addEventListener('cancel', function (e) { e.preventDefault(); hide(); });
+    box.addEventListener('close', function () {
+      box.classList.remove('is-shown');
+      if (lastThumb) lastThumb.focus({ preventScroll: true });
+    });
+  }
+
   /* ---------- current year ---------- */
   document.querySelectorAll('[data-year]').forEach(function (el) {
     el.textContent = String(new Date().getFullYear());
